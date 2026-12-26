@@ -30,31 +30,17 @@ Movie reviews contain valuable opinions and feedback, but manually analysing tho
 
 ## Dataset
 
-
-
 The project uses the IMDB Movie Reviews dataset containing 50,000 movie reviews.
 
-
-
 | Attribute | Description |
-
 |---|---|
-
 | Dataset | IMDB Movie Reviews |
-
 | Original samples | 50,000 |
-
 | Samples after duplicate removal | 49,582 |
-
 | Features | Review, Sentiment |
-
 | Target classes | Positive, Negative |
-
 | Training samples | 39,665 |
-
 | Testing samples | 9,917 |
-
-
 
 The dataset is included as `IMDB Dataset.csv` in this repository.
 
